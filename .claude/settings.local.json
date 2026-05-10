@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdfinfo \"/Users/hectgarc/Library/CloudStorage/OneDrive-Cisco/Documents/Development/claude-code-diagrams/BOM.pdf\")",
+      "Bash(python3 -c \"import pdfplumber\")",
+      "Bash(python3 -c \"import PyPDF2\")",
+      "Bash(python3 -c \"import fitz\")",
+      "Bash(python3 -m pip install --user --quiet pypdf)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import PIL\")",
+      "Bash(python3 -c \"import openpyxl\")",
+      "Bash(python3 -m pip install --user --quiet Pillow openpyxl)",
+      "Bash(python3 _build_diagram.py)",
+      "Bash(python3)",
+      "Bash(python3 _build_rack_elevation.py)",
+      "Bash(ls \"/Applications\" | grep -iE \"drawio|draw\\\\.io\" 2>&1; which drawio 2>&1; ls \"/Applications/draw.io.app/Contents/MacOS/\" 2>&1 | head -3)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --help)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format pdf --all-pages --crop --output MEL1-NXOS-physical-logical.pdf MEL1-NXOS-physical-logical.drawio)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format svg --page-index 1 --output MEL1-NXOS-physical-logical.physical.svg MEL1-NXOS-physical-logical.drawio)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format svg --page-index 2 --output MEL1-NXOS-physical-logical.logical.svg MEL1-NXOS-physical-logical.drawio)",
+      "Bash(/Applications/draw.io.app/Contents/MacOS/draw.io --export --format xml --uncompressed --output MEL1-NXOS-physical-logical.xml MEL1-NXOS-physical-logical.drawio)",
+      "Bash(mv _test_fix.drawio MEL1-NXOS-physical-logical.drawio)",
+      "Bash(rm _test_fix.svg)"
+    ]
+  }
+}
